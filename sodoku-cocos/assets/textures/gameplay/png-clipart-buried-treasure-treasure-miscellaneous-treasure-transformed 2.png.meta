@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a2ef4107-cc8f-45e9-ae0f-1e267e3c24b0",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 772,
+  "height": 772,
+  "platformSettings": {},
+  "subMetas": {
+    "png-clipart-buried-treasure-treasure-miscellaneous-treasure-transformed 2": {
+      "ver": "1.0.4",
+      "uuid": "2b265615-fc55-4b3b-99e6-d2ecc03ba43e",
+      "rawTextureUuid": "a2ef4107-cc8f-45e9-ae0f-1e267e3c24b0",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 2,
+      "offsetY": -4,
+      "trimX": 14,
+      "trimY": 21,
+      "width": 748,
+      "height": 738,
+      "rawWidth": 772,
+      "rawHeight": 772,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
